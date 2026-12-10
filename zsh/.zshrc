@@ -120,7 +120,7 @@ test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell
 
 # Define a function to run the script
 tmux_sessionizer() {
-    bash ~/bin/tmux-sessionizer.sh
+    bash ~/.config/tmux/tmux-sessionizer.sh
 }
 
 # Create the keybinding for Control-F
